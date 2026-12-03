@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_correlations",
+  "source_file": "@00612398 Code For Correlations.sas",
+  "source_blob_sha": "32de01062148b52e684b145c4a6f2042e716c0c6",
+  "source_commit": "809d387230a534ec569af4d40108b3a9345e16da",
+  "notes": "Analysis section of the SAS Enterprise Guide export (the _eg_conditional_dropds macro and the task code) run on a small invented stand-in for WORK.DAYO_PODS_0002, with the same column names and a Continent column; the EG session boilerplate (ODS tagsets, GOPTIONS, DEV) is left out."
+}

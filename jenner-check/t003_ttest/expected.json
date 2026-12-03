@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-03T04:51:42.058592Z",
+  "_captured_run_id": "r_93864995fd20416683de2c9f0d414d1d",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: The data set WORK.DAYO_PODS_0002 has 40 observations and 13 variables.",
+    "NOTE: PROC TTEST data=WORK.TMP0TEMPTABLEINPUT"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [
+      "Apparent symbolic reference _SASSERVERNAME not resolved."
+    ],
+    "runtime_warnings": []
+  }
+}
